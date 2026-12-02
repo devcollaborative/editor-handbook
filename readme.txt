@@ -2,7 +2,7 @@
 Contributors: devcollab, hbrokmeier, cparkinson
 Tags: documentation
 Requires at least: 6.0
-Tested up to: 6.8
+Tested up to: 7.1.5
 Stable tag: 2.0.5
 Requires PHP: 8.0
 License: GPLv2 or later
